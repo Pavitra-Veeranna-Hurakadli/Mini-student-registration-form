@@ -1,0 +1,19 @@
+{
+  "name": "student-registration-form",
+  "version": "1.0.0",
+  "description": "A mini student registration form with form validation using JavaScript, converts form data to JSON format, and displays the output on the screen",
+  "main": "script.js",
+  "scripts": {
+    "start": "open Index.html"
+  },
+  "keywords": [
+    "student",
+    "registration",
+    "form",
+    "validation",
+    "json",
+    "javascript"
+  ],
+  "author": "Student Form Developer",
+  "license": "ISC"
+}
